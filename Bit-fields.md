@@ -1,6 +1,9 @@
 # Bit fields
 Bit fields allow you to store "flags" in the form of bytes, inside of another byte. This system is used for constructing a very compact list of channels, but can also be used for other ByteProviders.
 
+## Class
+`com.minecade.deepend.bits.BitField.class`
+
 ## How to use it
 ```java
 // This is a bitfield object
