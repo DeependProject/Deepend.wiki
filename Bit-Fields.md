@@ -10,7 +10,7 @@ Bit fields allow you to store "flags" in the form of bytes, inside of another by
 // that will use com.minecade.deepend.channels.Channel's
 BitField<Channel> bitField;
 // This is how it's supposed to be initialized.
-// You pass is the ByteProviders, that will then
+// You pass the ByteProviders, that will then
 // be used in this bit field
 bitField = new BitField<>(Channel.values());
 // This will construct an integer containing
