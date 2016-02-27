@@ -1,4 +1,4 @@
-# [Protocol](https://github.com/DeependProject/Deepend/wiki/Protocol)/REMOVE_DATA
+# [Protocol](https://github.com/DeependProject/Deepend/wiki/Protocol)/GET_DATA
 
 ## Description
 Used to fetch data from the server data holders
