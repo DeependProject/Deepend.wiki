@@ -6,7 +6,6 @@ Used to add data to the server data holders
 ## Usage
 | Variable Type | Variable Description |
 | --- | --- |
-| String | Authentication Token (UUID) |
 | String | Request ID |
 | Byte | Category ID |
 | String | Provider Path |
@@ -16,7 +15,6 @@ Used to add data to the server data holders
 ## Returns
 | Variable Type | Variable Description |
 | --- | --- |
-| Byte | Server Response |
 | String | Echoed Request ID |
 | Byte | GenericResponse => Success Status |
 
