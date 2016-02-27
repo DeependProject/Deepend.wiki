@@ -1,4 +1,4 @@
-# Protocol/ADD_DATA
+# [Protocol](https://github.com/DeependProject/Deepend/wiki/Protocol)/ADD_DATA
 
 ## Description
 Used to add data to the server data holders
