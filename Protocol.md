@@ -13,7 +13,7 @@
 ### All request should be prefixed with:
 | Variable Type | Variable Description |
 | --- | --- |
-| Int | Channel ID |
+| Int | [Channel ID](https://github.com/DeependProject/Deepend/wiki/Channels) |
 
 For data management, also include (fetched with AUTHENTICATION):
 
@@ -25,4 +25,4 @@ For data management, also include (fetched with AUTHENTICATION):
 | Variable Type | Variable Description |
 | --- | --- |
 | Byte | Server Response Code |
-| Int | Channel ID |
+| Int | [Channel ID](https://github.com/DeependProject/Deepend/wiki/Channels) |
